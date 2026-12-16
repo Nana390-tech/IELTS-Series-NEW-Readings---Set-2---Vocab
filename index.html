@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reading Vocab 2 · Two Ways to Say It</title>
+<meta name="claude:search" content="An IELTS reading vocabulary lesson with 20 academic words about people, language and research: flip cards with audio and Arabic, meaning from context, same-meaning pairs, word families, gap prediction, spelling, a final quiz and a PDF certificate.">
+<style>
+:root{color-scheme:light;--bg:linear-gradient(180deg,#e4f1fb 0%,#ffffff 45%,#fffbe3 100%);--ink:#13273b;--deep:#0e3554;--muted:#4c6275;--line:#cde0f0;--soft:#e4f1fb;--tipbg:#fffbe3;--a1:#bfe0f7;--a2:#ffd21f;--a3:#1267a8;--ok:#15803d;--ok2:#7be0b4;--bad:#b4233f;--topbar:linear-gradient(90deg,#0e3554,#14507f);--logo:linear-gradient(135deg,#bfe0f7,#ffd21f);--hero:linear-gradient(135deg,#0e3554 0%,#1567a6 60%,#5b52b8 125%);--cardback:linear-gradient(150deg,#0e3554,#1567a6);--certbg:linear-gradient(180deg,#e4f1fb,#fff)}
+*{box-sizing:border-box;min-width:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;font-family:"Segoe UI","Trebuchet MS",Tahoma,Arial,sans-serif;font-size:18px;line-height:1.55;color:var(--ink);background:var(--bg);min-height:100vh;overflow-x:clip}
+.ar{font-family:Tahoma,"Segoe UI",Arial,sans-serif;direction:rtl;unicode-bidi:isolate}
+button,select,input{font-family:inherit}
+button{cursor:pointer}
+/* top */
+.top{position:sticky;top:0;z-index:50;background:var(--topbar);color:#fff;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+.top-in{max-width:1340px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:10px 16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800}
+.brand .logo{width:38px;height:38px;border-radius:12px;background:var(--logo);display:grid;place-items:center;font-size:22px}
+.brand small{display:block;font-weight:600;font-size:12px;opacity:.85;letter-spacing:1px}
+.steps{display:flex;gap:5px;flex-wrap:wrap;margin-left:auto}
+.steps button{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.2);padding:6px 10px;border-radius:999px;font-size:14px;font-weight:700}
+.steps button.on{background:var(--a1);color:var(--deep);border-color:transparent}.hero p,.hero h1{text-wrap:pretty}
+.steps button.done::after{content:" ✓";color:var(--ok2)}
+.tools{display:flex;gap:6px}
+.tools button{background:var(--a2);color:var(--deep);border:0;border-radius:10px;padding:7px 11px;font-weight:800;font-size:14px}
+.tools button.on{outline:3px solid #fff}
+.tools .arbtn{background:#fff;min-width:40px}.tools .arbtn.on{background:var(--ok2)}
+.prog{height:6px;background:rgba(255,255,255,.15)}.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a1),var(--a2),var(--a3));transition:width .4s}
+main{max-width:1100px;margin:0 auto;padding:22px 16px 60px}
+.view{display:none;animation:rise .4s ease}.view.on{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes pop{50%{transform:scale(1.12)}}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+/* hero */
+.hero{position:relative;overflow:hidden;border-radius:26px;padding:34px 34px 30px;color:#fff;background:var(--hero);box-shadow:0 16px 36px rgba(0,0,0,.2);min-height:300px}
+.hero h1{font-size:44px;line-height:1.05;margin:10px 0 8px;font-weight:900}
+.hero h1 span{color:var(--a2)}
+.hero p{font-size:19px;max-width:620px;margin:0 0 16px;opacity:.95}
+.pill{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:700;letter-spacing:1px}
+.hero .scene{position:absolute;right:0;bottom:0;width:46%}.hero .scene svg{display:block;width:100%}.hero>*:not(.scene):not(#fl){position:relative;z-index:1;max-width:54%}@media(max-width:820px){.hero>*:not(.scene):not(#fl){max-width:none}.hero .scene{position:static;width:auto;margin:10px -34px -30px}}
+.hero .big{position:absolute;right:30px;bottom:20px;font-size:110px;animation:bob 4s ease-in-out infinite;opacity:.9}
+.floaty{position:absolute;bottom:-30px;color:rgba(255,255,255,.55);font-weight:800;animation:up linear infinite;opacity:0}
+@keyframes up{0%{opacity:0;transform:translateY(0)}15%{opacity:.9}100%{opacity:0;transform:translateY(-360px)}}
+.btn{border:0;border-radius:14px;padding:11px 18px;font-weight:800;font-size:17px;box-shadow:0 5px 0 rgba(0,0,0,.15);transition:.15s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(2px);box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.btn.p{background:var(--a3);color:#fff}.btn.s{background:var(--a2);color:var(--deep)}.btn.w{background:#fff;color:var(--deep);border:2px solid var(--line);box-shadow:0 4px 0 var(--line)}
+.grid{display:grid;gap:14px}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:820px){.g3{grid-template-columns:1fr}.hero h1{font-size:34px}.hero .big{font-size:70px;opacity:.4}}
+.card{background:#fff;border-radius:18px;padding:18px;box-shadow:0 8px 22px rgba(0,0,0,.07);border:1px solid var(--line)}
+.stepcard{border-radius:18px;padding:16px;background:#fff;border:2px solid var(--line);cursor:pointer;transition:.2s}
+.stepcard:hover{transform:translateY(-3px);border-color:var(--a1)}
+.stepcard b{font-size:19px;color:var(--deep)}.stepcard .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--a3);color:#fff;font-weight:900;margin-right:6px}
+.h2{display:flex;align-items:center;gap:10px;margin:4px 0 6px}.h2 h2{margin:0;font-size:27px}.h2 .ico{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:24px;background:var(--logo)}
+.intro{color:var(--muted);margin:0 0 12px}
+.note-ar{display:none;color:var(--muted);font-size:17px;margin:4px 0}
+body.showar .note-ar{display:block}
+.tip{border-left:6px solid var(--a2);background:var(--tipbg);border-radius:12px;padding:10px 14px;margin:10px 0}
+/* word bank */
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.wc{perspective:900px;height:200px;cursor:pointer}
+.wc .in{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.wc.flip .in{transform:rotateY(180deg)}
+.wc .f,.wc .b{position:absolute;inset:0;border-radius:16px;padding:14px;backface-visibility:hidden;display:flex;flex-direction:column}
+.wc .f{background:#fff;border:2px solid var(--line);justify-content:center;align-items:center;text-align:center}
+.wc .f .w{font-size:24px;font-weight:900;color:var(--deep)}
+.wc .f .pos{font-size:14px;font-weight:800;color:#fff;background:var(--a3);border-radius:999px;padding:2px 10px;margin-top:6px}
+.wc .f .sp{position:absolute;top:10px;left:10px;font-size:12px;font-weight:800;background:var(--a2);color:var(--deep);border-radius:999px;padding:2px 8px}
+.wc .f .seen{position:absolute;top:10px;right:12px;color:var(--ok);font-weight:900}
+.wc .b{transform:rotateY(180deg);background:var(--cardback);color:#fff;justify-content:center;gap:4px;font-size:16px}
+.wc .b .ar{font-size:22px;font-weight:800;color:var(--a2)}
+.wc .b em{opacity:.95}
+.say{position:absolute;bottom:10px;right:10px;border:0;background:var(--a1);color:var(--deep);border-radius:50%;width:38px;height:38px;font-size:17px;z-index:2}
+.wc .f .say{background:var(--soft)}
+/* questions */
+.q{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0;box-shadow:0 4px 14px rgba(0,0,0,.04)}
+.q .stem{font-weight:700;margin-bottom:8px;font-size:18px}
+.q .stem .gapline{background:var(--soft);border-radius:10px;padding:8px 12px;display:block;font-weight:600;margin-top:4px}
+.blank{display:inline-block;min-width:90px;border-bottom:3px dashed var(--a3);text-align:center;font-weight:900;color:var(--a3)}
+.lab{font-size:14px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin:6px 0 4px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-weight:700;font-size:16px;color:var(--deep)}
+.chip:hover{border-color:var(--a1)}
+.chip.right{background:var(--ok);border-color:var(--ok);color:#fff;animation:pop .35s}
+.chip.wrong{background:#fff0f3;border-color:var(--bad);color:var(--bad);animation:shake .35s}
+.chip:disabled{cursor:default}
+.fb{display:none;margin-top:8px;border-radius:10px;padding:8px 12px;font-size:16px;background:var(--soft)}
+.fb.show{display:block;animation:rise .3s}
+.fb.ok{border-left:5px solid var(--ok)}.fb.no{border-left:5px solid var(--bad)}
+/* matching */
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:700px){.mgrid{grid-template-columns:1fr}}
+.mcol{display:flex;flex-direction:column;gap:8px}
+.mi{border:2px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;text-align:left;font-size:17px;font-weight:600;color:var(--ink);transition:.15s}
+.mi.sel{border-color:var(--a3);background:var(--soft)}
+.mi.done{border-color:var(--ok);background:#e8fbf1;color:#0b6b3e}
+.mi.bad{animation:shake .35s;border-color:var(--bad)}
+/* trap */
+.chat{background:var(--soft);border-radius:14px;padding:10px 12px;margin-bottom:8px}
+.chat p{margin:4px 0}.chat b{color:var(--a3)}
+/* spelling */
+.spell{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.spell input{font-size:20px;padding:8px 12px;border-radius:12px;border:2px solid var(--line);width:240px;font-weight:700;color:var(--deep)}
+.spell input.ok{border-color:var(--ok);background:#e8fbf1}.spell input.no{border-color:var(--bad);background:#fff0f3}
+.playb{border:0;border-radius:12px;padding:9px 14px;font-weight:800;background:var(--a1);color:var(--deep)}
+.playb.slow{background:#fff;border:2px solid var(--line)}.playb.sent{background:var(--a2)}
+.hint{font-size:15px;color:var(--muted)}
+.diff{font-family:Consolas,monospace;font-size:20px;letter-spacing:2px}
+.diff .x{background:#ffd5dc;color:var(--bad);border-radius:3px}
+.diff .k{color:var(--ok)}
+/* score */
+.scorebar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0}
+.scorebar .pts{font-weight:900;font-size:20px;color:var(--deep)}
+.badge{display:inline-flex;align-items:center;gap:6px;background:#fff7d6;border:2px solid var(--a2);border-radius:999px;padding:4px 12px;font-weight:800;margin:3px}
+/* glossary */
+.gbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0 14px}
+.gbar input{font-size:17px;padding:9px 14px;border-radius:12px;border:2px solid var(--line);flex:1;min-width:200px}
+.gtab{border:2px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-weight:800;color:var(--deep);font-size:15px}
+.gtab.on{background:var(--a3);border-color:var(--a3);color:#fff}
+.glist{display:flex;flex-direction:column;gap:8px}
+.gi{display:grid;grid-template-columns:200px 1fr 170px 44px;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-left:6px solid var(--a1);border-radius:14px;padding:12px 14px}
+.gi .gw{font-size:21px;font-weight:900;color:var(--deep)}.gi .gp{font-size:13px;font-weight:800;color:var(--a3)}
+.gi .gsp{display:inline-block;font-size:12px;font-weight:800;background:var(--a2);color:var(--deep);border-radius:999px;padding:1px 8px;margin-left:4px}
+.gi .gm{font-weight:600}.gi .ge{color:var(--muted);font-style:italic;font-size:16px}
+.gi .gar{font-size:20px;font-weight:800;color:var(--deep);text-align:right}
+.gi .say{position:static;background:var(--soft)}
+.gempty{color:var(--muted);padding:18px;text-align:center}
+@media(max-width:760px){.gi{grid-template-columns:1fr 44px}.gi .gar{text-align:left}.gi>.gx{grid-column:1}.gi .say{grid-row:1;grid-column:2}}
+/* certificate */
+.cert{max-width:820px;margin:16px auto 0;background:#fff;border-radius:22px;padding:12px;box-shadow:0 14px 40px rgba(0,0,0,.18)}
+.cert-in{border:6px double var(--a3);border-radius:16px;padding:30px;text-align:center;background:var(--certbg)}
+.cert h2{font-size:34px;margin:6px 0;color:var(--deep)}
+.cert .nm{font-size:34px;font-weight:900;color:var(--a3);border-bottom:3px solid var(--a2);display:inline-block;padding:0 18px;margin:10px 0}
+.namein{font-size:18px;padding:10px 14px;border-radius:12px;border:2px solid var(--line);width:260px}
+footer{text-align:center;color:var(--muted);font-size:15px;padding:18px 10px 40px}
+footer b{color:var(--deep)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(30px);opacity:0;width:max-content;max-width:92vw;background:var(--deep);color:#fff;padding:11px 18px;border-radius:14px;z-index:100;transition:.3s;font-weight:700;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:99}
+@media print{body *{visibility:hidden}#certPrint,#certPrint *{visibility:visible}#certPrint{position:absolute;left:0;top:0;width:100%;box-shadow:none}}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas><div class="toast" id="toast"></div>
+<header class="top"><div class="top-in">
+ <div class="brand"><div class="logo" id="logo"></div><div id="brandT"></div></div>
+ <nav class="steps" id="steps"></nav>
+ <div class="tools"><button class="arbtn" id="arBtn" title="Arabic help on/off">ع</button><button id="glossBtn" data-v="gloss" title="Open the glossary">📖 Glossary</button><button id="saveBtn">💾 Save</button><button id="loadBtn">📂 Load</button><input type="file" id="loadFile" accept=".json" hidden></div>
+</div><div class="prog"><i id="progBar"></i></div></header>
+<main>
+ <section class="view on" id="v-home"></section>
+ <section class="view" id="v-learn"></section>
+ <section class="view" id="v-detect"></section>
+ <section class="view" id="v-match"></section>
+ <section class="view" id="v-trap"></section>
+ <section class="view" id="v-family"></section>
+ <section class="view" id="v-spell"></section>
+ <section class="view" id="v-final"></section>
+ <section class="view" id="v-gloss"></section>
+</main>
+<footer id="foot"></footer>
+<script>
+const D={
+ id:"Vocab-R2-Two-Ways-to-Say-It",title:"Reading Vocab 2 · Two Ways to Say It",short:"Reading Vocab 2",sub:"LSC 0316 · SET 2 · FOR READINGS 2A AND 2B",pill:"New Batch 202620 · Reading Set 2",
+ heroLine:"20 words for reading about people and language",
+ heroText:"These words are common in IELTS readings about people, language and research. Learn all 20 now. You'll meet them in <b>Reading 2A</b> this week and <b>Reading 2B</b> next week.",
+ heroAr:"تعلّمي ٢٠ كلمة شائعة في نصوص الآيلتس عن الناس واللغة والأبحاث. ستجدينها في النص 2A هذا الأسبوع ثم في النص 2B الأسبوع القادم.",
+ listenName:"Reading 2A (The Island That Whistles)",emoji:"💬",
+ floaty:["context","replace","generation","method","survive","benefit","adapt","debate"],confetti:["#ffd21f","#1267a8","#5a4fb0","#4da374","#ffffff"],
+ words:[
+ {w:"represent",pos:"verb",ar:"يمثّل",mean:"to be a sign or symbol of something",ex:"On this map, the blue lines <b>represent</b> rivers."},
+ {w:"replace",pos:"verb",ar:"يحلّ محلّ / يستبدل",mean:"to take the place of something",ex:"Electric buses will <b>replace</b> the old ones next year."},
+ {w:"context",pos:"noun",ar:"سياق",mean:"the words or situation around something that help you understand it",ex:"I guessed the meaning of the word from the <b>context</b>.",spell:1},
+ {w:"adapt",pos:"verb",ar:"يتكيّف",mean:"to change so that you fit a new situation",ex:"New students quickly <b>adapt</b> to life at college.",spell:1},
+ {w:"generation",pos:"noun",ar:"جيل",mean:"all the people of about the same age",ex:"My grandmother's <b>generation</b> grew up without television.",spell:1},
+ {w:"heritage",pos:"noun (uncountable)",ar:"تراث",mean:"traditions, buildings and language from the past",ex:"Falconry is part of the UAE's <b>heritage</b>.",spell:1},
+ {w:"solution",pos:"noun",ar:"حلّ",mean:"a way to end a problem",ex:"Sharing cars is one <b>solution</b> to heavy traffic.",spell:1},
+ {w:"skilled",pos:"adjective",ar:"ماهر",mean:"able to do something well because of practice",ex:"It takes years to become a <b>skilled</b> surgeon."},
+ {w:"survive",pos:"verb",ar:"يبقى / ينجو",mean:"to continue to live or exist",ex:"Only a few of the old houses have <b>survived</b>.",spell:1},
+ {w:"compare",pos:"verb",ar:"يقارن",mean:"to look at how things are the same or different",ex:"The report <b>compares</b> schools in two cities."},
+ {w:"confuse",pos:"verb",ar:"يربك",mean:"to make someone unsure or unable to understand",ex:"Too many signs can <b>confuse</b> drivers."},
+ {w:"regularly",pos:"adverb",ar:"بانتظام",mean:"often, and at about the same times",ex:"She visits her aunt <b>regularly</b>, usually on Fridays.",spell:1},
+ {w:"measure",pos:"verb",ar:"يقيس",mean:"to find the size, amount or level of something",ex:"A nurse <b>measured</b> the child's height.",spell:1},
+ {w:"prefer",pos:"verb",ar:"يفضّل",mean:"to like one thing more than another",ex:"Most guests <b>prefer</b> tea to coffee in the evening."},
+ {w:"notice",pos:"verb",ar:"يلاحظ",mean:"to see, hear or feel that something is there",ex:"Did you <b>notice</b> the new sign near the gate?"},
+ {w:"borrow",pos:"verb",ar:"يستعير",mean:"to take and use something that belongs to someone else, and give it back later",ex:"Can I <b>borrow</b> your pen for a minute?"},
+ {w:"method",pos:"noun",ar:"طريقة",mean:"a way of doing something",ex:"Flash cards are a popular <b>method</b> of learning words.",spell:1},
+ {w:"advantage",pos:"noun",ar:"ميزة / أفضلية",mean:"something that helps you do better than others",ex:"Her height is an <b>advantage</b> in basketball.",spell:1},
+ {w:"benefit",pos:"noun / verb",ar:"فائدة / يستفيد",mean:"a good result; to be helped by something",ex:"One <b>benefit</b> of walking is better sleep.",spell:1},
+ {w:"debate",pos:"noun / verb",ar:"نقاش / يناقش",mean:"a discussion in which people have different opinions",ex:"There is a <b>debate</b> about phones in schools."}],
+ trap:[
+ {talk:[["Text","The word ‘light’ has several meanings. In ‘a light bag’, the <b>context</b> tells you that it means ‘not heavy’."]],q:"What does <b>context</b> mean here?",opts:["the words around it","the sound of the word","the age of the word"],ans:"the words around it",clue:"What helped you understand ‘light’? The word next to it!",why:"“a … bag” shows the meaning, so context = <b>the words around it</b>."},
+ {talk:[["Text","In many offices, video calls have <b>replaced</b> long business trips. Workers now meet on a screen and stay at home."]],q:"What does <b>replaced</b> mean here?",opts:["made more expensive","taken the place of","been the cause of"],ans:"taken the place of",clue:"Do workers still travel as much?",why:"People use video calls <b>instead of</b> trips, so the calls <b>took their place</b>."},
+ {talk:[["Text","Plants in the desert have <b>adapted</b> to dry conditions. Some, for example, store water in their thick leaves."]],q:"What does <b>adapted</b> mean here?",opts:["died because of","moved away from","changed to fit"],ans:"changed to fit",clue:"The example shows how the plants live with little water.",why:"Thick leaves that store water are an example of a <b>change that fits</b> the desert."},
+ {talk:[["Text","For years, experts have <b>debated</b> the age of the city. Some say it is 2,000 years old, while others believe it is much older."]],q:"What does <b>debated</b> mean here?",opts:["agreed almost completely on","given different opinions on","paid no attention to"],ans:"given different opinions on",clue:"Some say …, while others believe …",why:"“Some say … while others believe” shows <b>different opinions</b>."},
+ {talk:[["Text","Of the hundred trees that were planted, only twelve <b>survived</b> the first summer. The rest died in the heat."]],q:"What does <b>survived</b> mean here?",opts:["stayed alive during","started growing before","were planted in"],ans:"stayed alive during",clue:"What happened to the rest?",why:"“The rest <b>died</b>” is the contrast, so the twelve <b>stayed alive</b>."},
+ {talk:[["Text","Cooking at home has clear <b>benefits</b>, such as lower costs and healthier meals."]],q:"What does <b>benefits</b> mean here?",opts:["difficult rules","early mistakes","good results"],ans:"good results",clue:"<b>such as</b> gives examples. Are they good or bad?",why:"Lower costs and healthier meals are <b>good results</b>."}],
+ match:[{a:"skilled",b:"very able"},{a:"notice",b:"become aware of"},{a:"regularly",b:"often, at fixed times"},{a:"method",b:"way of doing something"},{a:"represent",b:"stand for"},{a:"heritage",b:"traditions from the past"},{a:"solution",b:"answer to a problem"},{a:"prefer",b:"like better"},{a:"generation",b:"people of a similar age"},{a:"survive",b:"continue to exist"}],
+ family:[
+ {q:"The two maps look the same, but there was some ____ about the street names.",opts:["confuse","confusion","confusing"],ans:"confusion",why:"After <b>some</b> we need a noun. confuse (verb) → <b>confusion</b> (noun)."},
+ {q:"The teacher made an interesting ____ between the two poems.",opts:["comparison","compare","compared"],ans:"comparison",why:"“an interesting ____” needs a noun. compare (verb) → <b>comparison</b> (noun)."},
+ {q:"Exercise is ____ for people of all ages.",opts:["benefit","benefits","beneficial"],ans:"beneficial",why:"After <b>is</b> we need an adjective. benefit (noun) → <b>beneficial</b> (adjective)."},
+ {q:"The ____ of the old boat is a surprise to everyone.",opts:["survive","survival","survived"],ans:"survival",why:"“The ____ of” needs a noun. survive (verb) → <b>survival</b> (noun)."},
+ {q:"The museum needs an accurate ____ of every room.",opts:["measurement","measuring","measured"],ans:"measurement",why:"“an accurate ____ of” needs a noun. measure (verb) → <b>measurement</b> (noun)."},
+ {q:"Students who take ____ breaks remember more.",opts:["regularly","regular","regulate"],ans:"regular",why:"Before the noun <b>breaks</b> we need an adjective. regularly (adverb) → <b>regular</b> (adjective)."},
+ {q:"Playing the violin well takes a lot of ____.",opts:["skilled","skilful","skill"],ans:"skill",why:"“a lot of ____” needs a noun. skilled (adjective) → <b>skill</b> (noun)."}],
+ detect:[
+ {line:"The red dots on the chart ___ large cities.",type:"verb",types:["verb","noun","adverb"],typeHint:"The sentence has no verb yet.",opts:["represent","represents","context","heritage"],ans:"represent",why:"dots (plural) + <b>verb</b>: they represent."},
+ {line:"We need a cheaper ___ to this problem.",type:"noun",types:["noun","verb","adverb"],typeHint:"“a cheaper …” → a + adjective + ?",opts:["solution","solve","replace","regularly"],ans:"solution",why:"a + adjective + <b>noun</b>: a cheaper solution."},
+ {line:"Wild animals must ___ to life near cities.",type:"verb",types:["verb","noun","adjective"],typeHint:"“must …” → base form.",opts:["adapt","adapted","method","skilled"],ans:"adapt",why:"must + <b>verb (base form)</b>."},
+ {line:"The machines are checked ___ to keep them safe.",type:"adverb",types:["adverb","adjective","noun"],typeHint:"How often are they checked?",opts:["regularly","regular","benefit","notice"],ans:"regularly",why:"An <b>adverb</b> describes the verb: checked how often?"},
+ {line:"The hotel is looking for a ___ cook.",type:"adjective",types:["adjective","verb","adverb"],typeHint:"“a … cook” → it describes the cook.",opts:["skilled","skill","compare","survive"],ans:"skilled",why:"a + <b>adjective</b> + noun: a skilled cook."},
+ {line:"Speaking two languages is a great ___ when you look for a job.",type:"singular noun",types:["singular noun","plural noun","verb"],typeHint:"“a great …” → one thing.",opts:["advantage","advantages","prefer","confuse"],ans:"advantage",why:"a great + <b>singular noun</b>."},
+ {line:"Stories like these pass from one ___ to the next.",type:"singular noun",types:["singular noun","adverb","verb"],typeHint:"“one …” → a thing you can count.",opts:["generation","generations","adapt","skilled"],ans:"generation",why:"one + <b>singular noun</b>."},
+ {line:"Scientists used a laser to ___ the distance.",type:"verb",types:["verb","noun","adjective"],typeHint:"“used a laser to …” → why did they use it?",opts:["measure","measured","debate","heritage"],ans:"measure",why:"to + <b>verb (base form)</b> shows the purpose."}],
+ spell:[{w:"context",sent:"The context helps you guess a new word.",clue:"the words around a word"},{w:"adapt",sent:"Birds can adapt to city life.",clue:"change for a new situation"},{w:"generation",sent:"Each generation has its own music.",clue:"people of the same age"},{w:"heritage",sent:"The old fort is part of our heritage.",clue:"traditions from the past"},{w:"solution",sent:"We found a simple solution.",clue:"the answer to a problem"},{w:"survive",sent:"Plants cannot survive without water.",clue:"stay alive"},{w:"measure",sent:"Please measure the length of the table.",clue:"find the size"},{w:"method",sent:"This is a new method of teaching.",clue:"a way of doing something"},{w:"advantage",sent:"Living near college is an advantage.",clue:"something that helps you"},{w:"benefit",sent:"Every member can benefit from the gym.",clue:"a good result"}],names:[],
+ final:[
+ {q:"Your <b>heritage</b> is …",opts:["your traditions from the past","your plans for the future","your marks and prizes at school"],ans:"your traditions from the past",why:"heritage = traditions, buildings and language from the past."},
+ {q:"Choose the correct spelling.",opts:["generation","genaration","generetion"],ans:"generation",why:"gen-<b>e</b>-r<b>a</b>-tion."},
+ {q:"“Many people use phones instead of cameras.” Phones have ____ cameras.",opts:["replaced","measured","noticed"],ans:"replaced",why:"use A instead of B = A has <b>replaced</b> B."},
+ {q:"“Experts disagree about the plan.” There is a ____ about the plan.",opts:["debate","solution","method"],ans:"debate",why:"people disagree = there is a <b>debate</b>."},
+ {q:"If you <b>adapt</b> to a place, you …",opts:["change to fit it","leave it quickly","draw a map of it"],ans:"change to fit it",why:"adapt = change for a new situation."},
+ {q:"Choose the correct spelling.",opts:["advantage","advantege","adventage"],ans:"advantage",why:"adv<b>a</b>nt<b>a</b>ge: two more a's after the first one."},
+ {q:"On the map, this sign ____ a hospital.",opts:["represents","borrows","survives"],ans:"represents",why:"is a sign of = <b>represents</b>."},
+ {q:"A ____ player has practised for many years.",opts:["skilled","confused","similar"],ans:"skilled",why:"able because of practice = <b>skilled</b>."},
+ {q:"Which word is an <b>adverb</b>?",opts:["regularly","context","prefer"],ans:"regularly",why:"Many adverbs end in <b>-ly</b>."},
+ {q:"“I like tea more than coffee.” I ____ tea.",opts:["prefer","compare","notice"],ans:"prefer",why:"like more = <b>prefer</b>."},
+ {q:"You <b>borrow</b> a book when you …",opts:["use it and give it back","buy it and keep it","write it and sell it"],ans:"use it and give it back",why:"borrow = use something that belongs to someone else, then return it."},
+ {q:"The <b>context</b> of a word is …",opts:["the words around it","the number of letters","the first letter"],ans:"the words around it",why:"Use the context to guess the meaning of a new word."},
+ {q:"Choose the correct spelling.",opts:["measure","mesure","meassure"],ans:"measure",why:"m<b>ea</b>sure, with one s."},
+ {q:"“There are several good results.” There are several …",opts:["benefits","generations","debates"],ans:"benefits",why:"good results = <b>benefits</b>."},
+ {q:"These traditions may not ____ if nobody teaches them.",opts:["survive","confuse","replace"],ans:"survive",why:"continue to exist = <b>survive</b>."}]
+};
+const ART={
+dolphin:`<svg viewBox="0 0 520 300" role="img" aria-label="Two dolphins calling to each other under the sea"><defs><linearGradient id="dg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d8fa8"/><stop offset="1" stop-color="#33647e"/></linearGradient></defs>
+<path d="M0 250C80 226 150 262 240 246S430 224 520 252V300H0Z" fill="#0b2b2d"/><g fill="none" stroke="#2bb184" stroke-width="7" stroke-linecap="round" class="sway"><path d="M40 268q-14-34 4-62"/><path d="M58 270q12-30-2-54"/><path d="M474 270q14-40-4-76"/><path d="M492 272q-10-30 6-52"/><path d="M452 272q-10-22 2-42"/></g>
+<g class="swim"><g transform="translate(14 60) scale(1.02)"><path d="M104 28C112 10 124 4 136 3C130 14 130 26 137 36Z" fill="#33647e"/><path d="M218 60C214 74 206 82 196 88C186 82 176 76 172 72C140 84 116 88 92 86C62 84 40 76 26 66C18 66 9 64 5 59C13 52 24 48 34 44C54 24 98 18 132 32C156 42 172 54 190 57C198 45 208 38 220 36C218 46 214 54 208 60Z" fill="url(#dg)"/><path d="M8 61C26 64 56 80 100 82C76 88 42 80 24 67Z" fill="#dcebea"/><path d="M72 78C74 96 84 108 98 113C98 100 98 90 94 82Z" fill="#33647e"/><circle cx="43" cy="53" r="3.6" fill="#0b2b2d"/><path d="M12 60q12 4 24 1" stroke="#21485b" stroke-width="2" fill="none"/></g></g>
+<g class="swim b"><g transform="translate(506 128) scale(-.82 .82)"><path d="M104 28C112 10 124 4 136 3C130 14 130 26 137 36Z" fill="#33647e"/><path d="M218 60C214 74 206 82 196 88C186 82 176 76 172 72C140 84 116 88 92 86C62 84 40 76 26 66C18 66 9 64 5 59C13 52 24 48 34 44C54 24 98 18 132 32C156 42 172 54 190 57C198 45 208 38 220 36C218 46 214 54 208 60Z" fill="url(#dg)"/><path d="M8 61C26 64 56 80 100 82C76 88 42 80 24 67Z" fill="#dcebea"/><path d="M72 78C74 96 84 108 98 113C98 100 98 90 94 82Z" fill="#33647e"/><circle cx="43" cy="53" r="3.6" fill="#0b2b2d"/><path d="M12 60q12 4 24 1" stroke="#21485b" stroke-width="2" fill="none"/></g></g>
+<path class="wave" d="M262 62c16-34 26 34 42 0s24 38 42 0 24 26 40-4 24 22 38 4" fill="none" stroke="#ff9aae" stroke-width="6" stroke-linecap="round"/><path class="wave b" d="M74 214c14 24 24-28 40 0s24-22 40 0 22 18 36-2" fill="none" stroke="#ffd97a" stroke-width="6" stroke-linecap="round"/></svg>`,
+dugong:`<svg viewBox="0 0 520 300" role="img" aria-label="A dugong feeding on seagrass"><defs><linearGradient id="ug" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b7a99a"/><stop offset="1" stop-color="#7f7468"/></linearGradient></defs>
+<path d="M0 238C120 222 260 244 520 230V300H0Z" fill="#d9bf8f"/><path d="M230 262C320 250 420 258 520 250V268C420 276 320 270 236 276Z" fill="#c3a673"/>
+<g fill="none" stroke="#2bb184" stroke-width="6" stroke-linecap="round" class="sway">${[...Array(17)].map((_,i)=>`<path d="M${10+i*12} ${262+(i%3)*8}q${i%2?10:-10}-${24+(i*7)%22} ${i%3-1}-${46+(i*11)%26}"/>`).join("")}</g>
+<g class="swim"><g transform="translate(128 74) scale(1.42)"><path d="M34 72C38 48 62 34 98 32C142 28 180 44 206 60C216 48 230 40 246 40C242 52 236 62 228 68C238 76 244 88 244 100C230 96 216 88 204 78C180 94 144 106 104 102C82 102 66 98 54 100C50 112 36 116 24 110C18 102 22 84 34 72Z" fill="url(#ug)"/><path d="M60 98C90 96 140 100 186 84C160 100 130 106 100 102Z" fill="#d8ccbd"/><path d="M82 92C78 108 84 122 98 128C106 120 106 104 102 94Z" fill="#6d6358"/><circle cx="52" cy="66" r="3.4" fill="#2a241e"/><path d="M28 92q10-4 20 2" stroke="#5b5147" stroke-width="2.4" fill="none"/><g fill="#5b5147"><circle cx="28" cy="102" r="1.5"/><circle cx="34" cy="105" r="1.5"/><circle cx="40" cy="104" r="1.5"/><circle cx="46" cy="101" r="1.5"/><circle cx="27" cy="97" r="1.5"/></g><path d="M36 76q5-3 9 0" stroke="#5b5147" stroke-width="2.4" fill="none"/></g></g>
+<g fill="#eaf7f2" opacity=".75" class="bub"><circle cx="150" cy="120" r="6"/><circle cx="138" cy="92" r="4"/><circle cx="156" cy="66" r="8"/></g></svg>`};
+ART.whistler=`<svg viewBox="0 0 520 300" role="img" aria-label="A person whistling across a deep valley to a house"><circle cx="268" cy="74" r="34" fill="#ffd21f"/><path d="M110 300L230 120L300 190L390 96L520 230V300Z" fill="#5b93a8"/><path d="M0 170C60 150 110 168 150 190C190 214 210 262 232 300H0Z" fill="#2f7d57"/><path d="M0 170C60 150 110 168 150 190L120 196C80 178 40 176 0 190Z" fill="#4da374"/><path d="M520 150C470 146 430 164 400 190C366 222 350 264 334 300H520Z" fill="#25664a"/><path d="M520 150C470 146 430 164 400 190L428 192C460 176 490 170 520 170Z" fill="#4da374"/>
+<g><path d="M440 168h44v-30h-44z" fill="#fff8e6"/><path d="M434 140l28-22 28 22z" fill="#c8502f"/><path d="M456 168v-16h11v16z" fill="#7a4a2b"/><path d="M445 146h8v8h-8zM472 146h8v8h-8z" fill="#5b93a8"/></g>
+<g><path d="M66 178l6-56h30l8 60-14 2-8-36-8 34z" fill="#22405c"/><path d="M66 84q20-14 40 0l4 46H62z" fill="#f3efe4"/><path d="M98 90l34-16 6 9-34 24z" fill="#f3efe4"/><path d="M130 75l8-9 8 6-8 12z" fill="#c98f68"/><circle cx="88" cy="58" r="19" fill="#c98f68"/><path d="M62 50q26-12 54 0l-2 5q-26-8-50 0z" fill="#7a4a2b"/><path d="M72 48q2-20 17-20t17 20z" fill="#8f5a35"/><circle cx="97" cy="58" r="2.4" fill="#2a1b12"/><circle cx="106" cy="66" r="3" fill="#5b2f1c"/><path d="M68 92l-8 26 34 4 14-50" fill="none" stroke="#f3efe4" stroke-width="10" stroke-linejoin="round"/><circle cx="108" cy="70" r="6" fill="#c98f68"/></g>
+<g fill="none" stroke="#ffd21f" stroke-width="6" stroke-linecap="round"><path class="wave" d="M154 74c16-30 28 30 44 0s28 34 44 2"/><path class="wave b" d="M262 118c16-28 28 28 44 0s28 30 44 4 26 22 42 4"/></g></svg>`;
+ART.bilingual=`<svg viewBox="0 0 520 300" role="img" aria-label="A grandmother and a child talking in two languages"><path d="M0 262H520V300H0Z" fill="#1c174a"/><path d="M70 262V200q0-26 26-26H420q26 0 26 26V262Z" fill="#e0a458"/><path d="M54 262V214q0-16 18-16t18 16V262ZM426 262V214q0-16 18-16t18 16V262Z" fill="#c88a3e"/>
+<g><path d="M118 262C112 190 130 150 172 148C214 150 230 190 226 262Z" fill="#17264a"/><path d="M134 120C130 66 214 66 212 120C212 150 198 168 172 168C146 168 136 150 134 120Z" fill="#17264a"/><ellipse cx="174" cy="116" rx="26" ry="30" fill="#d9a179"/><path d="M162 112q5-4 9 0M180 112q5-4 9 0" stroke="#4a2c1b" stroke-width="2.6" fill="none"/><path d="M166 128q9 8 18 0" stroke="#8a3b2a" stroke-width="3" fill="none"/><path d="M206 206q26 10 50 4" stroke="#17264a" stroke-width="20" stroke-linecap="round"/><circle cx="264" cy="209" r="9" fill="#d9a179"/></g>
+<g><path d="M300 262C298 218 308 196 334 194C360 196 370 218 368 262Z" fill="#ffd21f"/><circle cx="334" cy="164" r="30" fill="#d9a179"/><path d="M302 166C298 122 372 122 367 166C360 148 346 142 330 144C316 146 306 152 302 166Z" fill="#2a1b12"/><circle cx="304" cy="178" r="10" fill="#2a1b12"/><circle cx="366" cy="178" r="10" fill="#2a1b12"/><circle cx="324" cy="166" r="3" fill="#2a1b12"/><circle cx="345" cy="166" r="3" fill="#2a1b12"/><path d="M326 178q8 7 16 0" stroke="#8a3b2a" stroke-width="3" fill="none"/></g>
+<g class="swim"><path d="M20 34q0-16 16-16H128q16 0 16 16V66q0 16-16 16H122l8 22-30-22H36q-16 0-16-16Z" fill="#fff"/><text x="82" y="61" font-size="32" font-family="Tahoma,Arial" font-weight="700" fill="#17264a" text-anchor="middle" direction="rtl">مرحبا</text></g><g class="swim b"><path d="M372 52q0-16 16-16H488q16 0 16 16V84q0 16-16 16H414l-30 22 8-22H388q-16 0-16-16Z" fill="#ffd21f"/><text x="438" y="79" font-size="30" font-family="Arial" font-weight="700" fill="#17264a" text-anchor="middle">Hello!</text></g></svg>`;
+
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("show"),2200)}
+const STEPS=[["home","Start"],["learn","1 Words"],["trap","2 Meaning clues"],["match","3 Same meaning"],["family","4 Word families"],["detect","5 Gap detective"],["spell","6 Spell it"],["final","7 Final check"]];
+const S={seen:{},done:{},detect:{},match:{},trap:{},family:{},spell:{},final:null,name:"",pts:0};
+let cur="home";
+
+/* ---------- speech ---------- */
+let VOICE=null;
+function pickVoice(){const v=speechSynthesis.getVoices();VOICE=v.find(x=>/en-GB/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang))||null}
+if("speechSynthesis" in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
+function say(text,rate){if(!("speechSynthesis" in window)){toast("Sound isn't available in this browser");return}
+  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);if(VOICE)u.voice=VOICE;u.lang="en-GB";u.rate=rate||0.95;speechSynthesis.speak(u)}
+function spellOut(word,slow){const letters=word.toUpperCase().replace(/[^A-Z ]/g,"").split("").map(c=>c===" "?"... space...":c);
+  // group double letters the IELTS way
+  const out=[];for(let i=0;i<letters.length;i++){if(letters[i]!=="... space..."&&letters[i]===letters[i+1]){out.push("double "+letters[i]);i++}else out.push(letters[i])}
+  say(out.join(", "),slow?0.55:0.9)}
+
+/* ---------- header / nav ---------- */
+$("#logo").textContent=D.emoji;
+$("#brandT").innerHTML=`${esc(D.short)}<small>${esc(D.sub)}</small>`;
+$("#steps").innerHTML=STEPS.map(([k,l])=>`<button data-v="${k}">${l}</button>`).join("");
+$("#foot").innerHTML=`${esc(D.title)} · New Batch 202620 · LSC 0316<br>Designed by: <b>Nazila Motahari</b>`;
+function go(v){if(v==="gloss"&&cur!=="gloss")gBack=cur;cur=v;$$(".view").forEach(x=>x.classList.remove("on"));$("#v-"+v).classList.add("on");
+  $("#glossBtn").classList.toggle("on",v==="gloss");$$("#steps button").forEach(b=>{b.classList.toggle("on",b.dataset.v===v);b.classList.toggle("done",!!S.done[b.dataset.v])});
+  render[v]();window.scrollTo({top:0,behavior:"smooth"});if("speechSynthesis" in window)speechSynthesis.cancel()}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(b){go(b.dataset.v)}});
+function finishStep(k,msg){if(!S.done[k]){S.done[k]=1;S.pts+=20;confetti(70)}toast(msg||"Step complete! ⭐");updateProg()}
+function updateProg(){const n=Object.keys(S.done).length;$("#progBar").style.width=(n/7*100)+"%";$$("#steps button").forEach(b=>b.classList.toggle("done",!!S.done[b.dataset.v]))}
+function nextBtn(k){const i=STEPS.findIndex(s=>s[0]===k);const n=STEPS[i+1];return n?`<button class="btn p" data-v="${n[0]}">Next: ${n[1].replace(/^\d /,"")} →</button>`:""}
+const head=(ico,t,intro,ar)=>`<div class="h2"><div class="ico">${ico}</div><h2>${t}</h2></div><p class="intro">${intro}</p><p class="note-ar ar">${ar}</p>`;
+
+const render={};
+/* ---------- HOME ---------- */
+render.home=()=>{
+  $("#v-home").innerHTML=`<div class="hero"><div id="fl"></div><span class="pill">${esc(D.pill)}</span><h1>${esc(D.short)}<br><span>${esc(D.heroLine)}</span></h1>
+   <p>${D.heroText}</p><p class="note-ar ar" style="color:#fff">${D.heroAr}</p>
+   <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn s" data-v="learn">Start with the words →</button><button class="btn w" data-v="gloss">📖 Glossary</button></div><div class="scene">${ART.whistler}</div></div>
+   <div class="tip" style="margin-top:16px"><b>Do this lesson before</b> ${esc(D.listenName)}. It takes about 35–40 minutes. Use <b>💾 Save</b> to stop and continue later.</div>
+   <div class="grid g3" style="margin-top:12px">${STEPS.slice(1).map(([k,l],i)=>`<div class="stepcard" data-v="${k}"><span class="n">${i+1}</span><b>${l.replace(/^\d /,"")}</b><div class="intro" style="margin:6px 0 0;font-size:15px">${STEPDESC[k]}</div></div>`).join("")}</div>`;
+  const f=$("#fl");D.floaty.forEach((w,i)=>{const s=document.createElement("span");s.className="floaty";s.textContent=w;s.style.cssText=`left:${5+Math.random()*85}%;font-size:${16+Math.random()*12}px;animation-duration:${9+Math.random()*7}s;animation-delay:${-Math.random()*12}s`;f.appendChild(s)});
+};
+const STEPDESC={learn:"Meet the 20 words. Flip each card, listen and read the example.",trap:"Use the words around a new word to work out its meaning.",match:"IELTS questions use different words from the text. Match the same meanings.",family:"Choose the right form: noun, verb, adjective or adverb.",detect:"Which type of word fits the gap? Then choose the word.",spell:"Listen and spell ten words you may need to write.",final:"A mixed quiz. Score 80% or more for your certificate."};
+
+/* ---------- GLOSSARY ---------- */
+let gF="all",gQ="";
+render.gloss=()=>{
+  $("#v-gloss").innerHTML=head("📖","Glossary",`All ${D.words.length} words from this lesson. Press 🔊 to hear a word. Words marked <b>✏️ spell</b> are the ones to learn to spell.`,"جميع كلمات الدرس مع المعنى والترجمة. يمكنك تنزيلها كملف PDF.")+
+   `<div class="gbar"><input id="gSearch" placeholder="🔍 Search for a word, a meaning or Arabic…" value="${esc(gQ)}">
+    <button class="gtab ${gF==="all"?"on":""}" data-gf="all">All</button><button class="gtab ${gF==="az"?"on":""}" data-gf="az">A–Z</button><button class="gtab ${gF==="spell"?"on":""}" data-gf="spell">✏️ Spelling words</button>
+    <button class="btn p" id="gPdf" style="font-size:15px;padding:9px 14px">⬇️ Download PDF</button></div><div class="glist" id="gList"></div>
+    <div class="scorebar"><button class="btn w" data-v="${cur==="gloss"&&gBack?gBack:"home"}">← Back</button></div>`;
+  gDraw();$("#gSearch").oninput=e=>{gQ=e.target.value;gDraw()};$("#gPdf").onclick=glossaryPDF;
+};
+let gBack="home";
+function gDraw(){let L=D.words.map((w,i)=>({...w,i}));if(gF==="spell")L=L.filter(w=>w.spell);if(gF==="az")L.sort((a,b)=>a.w.localeCompare(b.w));
+  const q=gQ.trim().toLowerCase();if(q)L=L.filter(w=>(w.w+" "+w.mean+" "+w.pos+" "+plain(w.ex)).toLowerCase().includes(q)||w.ar.includes(gQ.trim()));
+  $("#gList").innerHTML=L.length?L.map(w=>`<div class="gi"><div class="gx"><div class="gw">${esc(w.w)}${w.spell?'<span class="gsp">✏️ spell</span>':''}</div><div class="gp">${esc(w.pos)}</div></div>
+   <div class="gx"><div class="gm">${esc(w.mean)}</div><div class="ge">“${w.ex}”</div></div><div class="gar ar gx">${w.ar}</div><button class="say" data-say="${w.i}" aria-label="Hear ${esc(w.w)}">🔊</button></div>`).join(""):'<div class="gempty">No words found. Try another search.</div>'}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-gf]");if(t){gF=t.dataset.gf;$$("[data-gf]").forEach(x=>x.classList.toggle("on",x===t));gDraw()}});
+
+/* ---------- 1 LEARN ---------- */
+render.learn=()=>{
+  const n=Object.keys(S.seen).length;
+  $("#v-learn").innerHTML=head("📖","Step 1 · Word bank",`Tap a card to flip it. Press 🔊 to hear the word. Cards marked <b>✏️ spell</b> are in the spelling step. <b id="seenN">${n}</b>/20 seen.`,"اضغط على البطاقة لرؤية المعنى. الكلمات المعلّمة ✏️ ستكتبينها في خطوة الإملاء.")+
+  `<div class="tip">📖 All 20 words are also in the <button class="btn s" data-v="gloss" style="font-size:15px;padding:7px 12px">Glossary</button>. Open it any time from the top bar, and download it as a PDF.</div><div class="words">${D.words.map((w,i)=>`<div class="wc ${S.seen[i]?'':''}" data-i="${i}"><div class="in">
+     <div class="f">${w.spell?'<span class="sp">✏️ spell</span>':''}${S.seen[i]?'<span class="seen">✓</span>':''}<div class="w">${esc(w.w)}</div><div class="pos">${esc(w.pos)}</div><button class="say" data-say="${i}" aria-label="Hear ${esc(w.w)}">🔊</button></div>
+     <div class="b"><span class="ar">${w.ar}</span><b>${esc(w.mean)}</b><em>“${w.ex}”</em><button class="say" data-sayex="${i}" aria-label="Hear the example">🔊</button></div></div></div>`).join("")}</div>
+   <div class="scorebar">${nextBtn("learn")}</div>`;
+};
+document.addEventListener("click",e=>{
+  const s=e.target.closest("[data-say]");if(s){e.stopPropagation();say(D.words[+s.dataset.say].w);return}
+  const x=e.target.closest("[data-sayex]");if(x){e.stopPropagation();say(D.words[+x.dataset.sayex].ex.replace(/<[^>]+>/g,""));return}
+  const c=e.target.closest(".wc");if(c){c.classList.toggle("flip");const i=+c.dataset.i;if(!S.seen[i]){S.seen[i]=1;const f=c.querySelector(".f");f.insertAdjacentHTML("beforeend",'<span class="seen">✓</span>');$("#seenN").textContent=Object.keys(S.seen).length;if(Object.keys(S.seen).length===D.words.length)finishStep("learn","All 20 words seen! ⭐")}}
+});
+
+/* ---------- 2 DETECTIVE ---------- */
+let detOrder=null;
+render.detect=()=>{
+  detOrder=detOrder||shuffle(D.detect.map((_,i)=>i));
+  $("#v-detect").innerHTML=head("🔍","Step 5 · Gap detective","In sentence completion, the words around the gap help you. First decide what <b>type</b> of word is missing. Then choose the word.","اقرأ الجملة أولاً وتوقّع نوع الكلمة (اسم، فعل، صفة، رقم…) ثم اختر الكلمة الصحيحة.")+
+  detOrder.map((i,k)=>{const d=D.detect[i],st=S.detect[i]||{};const typeOpts=shuffle(d.types),wordOpts=shuffle(d.opts);
+   return `<div class="q" id="dq${i}"><div class="stem">${k+1}. <span class="gapline">${d.line.replace("___",'<span class="blank">'+(st.w?esc(d.ans):"?")+'</span>')}</span></div>
+    <div class="lab">a) What type of word?</div><div class="chips" data-dt="${i}">${typeOpts.map(t=>`<button class="chip ${st.t&&t===d.type?'right':''}" ${st.t?'disabled':''} data-v2="${esc(t)}">${esc(t)}</button>`).join("")}</div>
+    <div class="lab" style="${st.t?'':'opacity:.4'}">b) Which word?</div><div class="chips" data-dw="${i}">${wordOpts.map(t=>`<button class="chip ${st.w&&t===d.ans?'right':''}" ${(st.w||!st.t)?'disabled':''} data-v2="${esc(t)}">${esc(t)}</button>`).join("")}</div>
+    <div class="fb ${st.w?'show ok':''}" id="dfb${i}">${st.w?'💡 '+d.why:''}</div></div>`}).join("")+
+  `<div class="scorebar"><span class="pts" id="detN"></span>${nextBtn("detect")}</div>`;
+  detCount();
+};
+function detCount(){const n=Object.values(S.detect).filter(x=>x.w).length;const e=$("#detN");if(e)e.textContent=`${n}/${D.detect.length} solved`;if(n===D.detect.length)finishStep("detect","Great detective work! 🔍")}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-dt] .chip, [data-dw] .chip");if(!b||b.disabled)return;
+  const box=b.parentElement,isT=box.dataset.dt!==undefined,i=+(isT?box.dataset.dt:box.dataset.dw),d=D.detect[i];S.detect[i]=S.detect[i]||{};
+  const v=b.dataset.v2,right=isT?d.type:d.ans;
+  if(v===right){b.classList.add("right");box.querySelectorAll(".chip").forEach(c=>c.disabled=true);
+    if(isT){S.detect[i].t=1;const w=$(`[data-dw="${i}"]`);w.previousElementSibling.style.opacity=1;w.querySelectorAll(".chip").forEach(c=>c.disabled=false)}
+    else{S.detect[i].w=1;$(`#dq${i} .blank`).textContent=d.ans;const f=$("#dfb"+i);f.className="fb show ok";f.innerHTML="💡 "+d.why;S.pts+=2;detCount()}}
+  else{b.classList.add("wrong");setTimeout(()=>b.classList.remove("wrong"),450);
+    if(isT){const f=$("#dfb"+i);f.className="fb show no";f.innerHTML="🤔 Look at the words <b>around</b> the gap. "+d.typeHint}}
+});
+
+/* ---------- 3 SAME MEANING ---------- */
+let mSel=null,mRight=null;
+render.match=()=>{
+  const left=D.match.map((m,i)=>i),right=mRight||(mRight=shuffle(D.match.map((m,i)=>i)));
+  $("#v-match").innerHTML=head("🔗","Step 3 · Same meaning","The question and the text often use <b>different words with the same meaning</b>. Tap a word on the left, then its partner on the right.","في القراءة، السؤال يستخدم كلمات مختلفة عن النص بنفس المعنى. طابق كل كلمة مع مرادفها.")+
+   `<div class="tip"><b>Why?</b> If the text says <i>${esc(D.match[0].a)}</i>, the question may say <i>${esc(D.match[0].b)}</i>. Learn to see the pairs.</div>
+   <div class="mgrid"><div class="mcol">${left.map(i=>`<button class="mi ${S.match[i]?'done':''}" data-ml="${i}">📝 ${esc(D.match[i].a)}</button>`).join("")}</div>
+   <div class="mcol">${right.map(i=>`<button class="mi ${S.match[i]?'done':''}" data-mr="${i}">❓ ${esc(D.match[i].b)}</button>`).join("")}</div></div>
+   <div class="scorebar"><span class="pts" id="mN"></span>${nextBtn("match")}</div>`;mCount();
+};
+function mCount(){const n=Object.keys(S.match).length;const e=$("#mN");if(e)e.textContent=`${n}/${D.match.length} pairs`;if(n===D.match.length)finishStep("match","All pairs matched! 🔗")}
+document.addEventListener("click",e=>{
+  const l=e.target.closest("[data-ml]");if(l){if(S.match[l.dataset.ml])return;$$("[data-ml]").forEach(x=>x.classList.remove("sel"));l.classList.add("sel");mSel=+l.dataset.ml;return}
+  const r=e.target.closest("[data-mr]");if(r){if(mSel===null){toast("First tap a word on the left 📝");return}const j=+r.dataset.mr;if(S.match[j])return;
+    if(j===mSel){S.match[j]=1;S.pts+=2;$(`[data-ml="${j}"]`).className="mi done";r.className="mi done";mSel=null;say(D.match[j].b);mCount()}
+    else{r.classList.add("bad");setTimeout(()=>r.classList.remove("bad"),400)}}
+});
+
+/* ---------- 4 TRAP TALK ---------- */
+let trOrder=null;
+render.trap=()=>{
+  trOrder=trOrder||shuffle(D.trap.map((_,i)=>i));
+  $("#v-trap").innerHTML=head("🔎","Step 2 · Meaning clues","You won't know every word in an IELTS text. Read the whole sentence and look for <b>clues</b>: an example, a contrast, a result or an explanation.","لن تعرفي كل كلمة في النص. اقرئي الجملة كاملة وابحثي عن دلائل تساعدك على فهم المعنى.")+
+  trOrder.map((i,k)=>{const t=D.trap[i],st=S.trap[i];return `<div class="q"><div class="chat">${t.talk.map(([who,line])=>`<p><b>${who}:</b> ${line}</p>`).join("")}<button class="say" style="position:static;margin-top:4px;width:auto;height:auto;border-radius:10px;padding:4px 10px;font-size:15px" data-trsay="${i}">🔊 Listen</button></div>
+   <div class="stem">${k+1}. ${t.q}</div><div class="chips" data-tr="${i}">${shuffle(t.opts).map(o=>`<button class="chip ${st&&o===t.ans?'right':''}" ${st?'disabled':''} data-v2="${esc(o)}">${esc(o)}</button>`).join("")}</div>
+   <div class="fb ${st?'show ok':''}" id="tfb${i}">${st?'💡 '+t.why:''}</div></div>`}).join("")+
+  `<div class="tip"><b>Clue signals:</b> <i>such as</i> (example) · <i>but, despite</i> (contrast) · <i>so, because</i> (result) · <i>a comma or “which is”</i> (explanation)</div><div class="scorebar"><span class="pts" id="tN"></span>${nextBtn("trap")}</div>`;tCount();
+};
+function tCount(){const n=Object.keys(S.trap).length;const e=$("#tN");if(e)e.textContent=`${n}/${D.trap.length} correct`;if(n===D.trap.length)finishStep("trap","Great use of clues! ⭐")}
+document.addEventListener("click",e=>{
+  const s=e.target.closest("[data-trsay]");if(s){const t=D.trap[+s.dataset.trsay];say(t.talk.map(x=>x[1].replace(/<[^>]+>/g,"")).join(" ... "));return}
+  const b=e.target.closest("[data-tr] .chip");if(!b||b.disabled)return;const i=+b.parentElement.dataset.tr,t=D.trap[i];
+  if(b.dataset.v2===t.ans){b.classList.add("right");b.parentElement.querySelectorAll(".chip").forEach(c=>c.disabled=true);S.trap[i]=1;S.pts+=3;const f=$("#tfb"+i);f.className="fb show ok";f.innerHTML="💡 "+t.why;tCount()}
+  else{b.classList.add("wrong");setTimeout(()=>b.classList.remove("wrong"),450);const f=$("#tfb"+i);f.className="fb show no";f.innerHTML="Not this one. "+t.clue}
+});
+
+/* ---------- FAMILY ---------- */
+let faO=null;
+render.family=()=>{faO=faO||shuffle(D.family.map((_,i)=>i));
+  $("#v-family").innerHTML=head("🧩","Step 4 · Word families","One word can have several forms. In a gap, only <b>one form</b> is correct. Look at the words before and after the gap.","للكلمة الواحدة أكثر من شكل. انظري إلى الكلمات قبل الفراغ وبعده لاختيار الشكل الصحيح.")+
+  faO.map((i,k)=>{const t=D.family[i],st=S.family[i];return `<div class="q"><div class="stem">${k+1}. ${t.q.replace("____",'<span class="blank">'+(st?t.ans:"?")+"</span>")}</div><div class="chips" data-fa="${i}">${shuffle(t.opts).map(o=>`<button class="chip ${st&&o===t.ans?'right':''}" ${st?'disabled':''} data-v2="${esc(o)}">${esc(o)}</button>`).join("")}</div><div class="fb ${st?'show ok':''}" id="fafb${i}">${st?'💡 '+t.why:''}</div></div>`}).join("")+`<div class="scorebar"><span class="pts" id="faN"></span>${nextBtn("family")}</div>`;faC()};
+function faC(){const n=Object.keys(S.family).length,e=$("#faN");if(e)e.textContent=`${n}/${D.family.length} correct`;if(n===D.family.length)finishStep("family","Word families complete! ⭐")}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-fa] .chip");if(!b||b.disabled)return;const i=+b.parentElement.dataset.fa,t=D.family[i],f=$("#fafb"+i);
+  if(b.dataset.v2===t.ans){b.classList.add("right");b.parentElement.querySelectorAll(".chip").forEach(c=>c.disabled=true);b.closest(".q").querySelector(".blank").textContent=t.ans;S.family[i]=1;S.pts+=3;f.className="fb show ok";f.innerHTML="💡 "+t.why;faC()}
+  else{b.classList.add("wrong");setTimeout(()=>b.classList.remove("wrong"),450);f.className="fb show no";f.innerHTML="Not this form. Do you need a noun, a verb or an adjective here?"}});
+
+/* ---------- 5 SPELL IT ---------- */
+const normW=t=>t.toLowerCase().replace(/[^a-z ]/g,"").replace(/\s+/g," ").trim();
+function diffHTML(got,want){const m=got.length,n=want.length,d=[...Array(m+1)].map((_,i)=>[i,...Array(n).fill(0)]);for(let j=1;j<=n;j++)d[0][j]=j;for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(got[i-1]===want[j-1]?0:1));
+  let i=m,j=n,out=[];while(i>0||j>0){if(i>0&&j>0&&d[i][j]===d[i-1][j-1]+(got[i-1]===want[j-1]?0:1)){out.unshift(got[i-1]===want[j-1]?`<span class="k">${esc(got[i-1])}</span>`:`<span class="x">${esc(got[i-1])}</span>`);i--;j--}
+  else if(j>0&&d[i][j]===d[i][j-1]+1){out.unshift('<span class="x">_</span>');j--}else{out.unshift(`<span class="x">${esc(got[i-1])}</span>`);i--}}return out.join("")}
+render.spell=()=>{
+  $("#v-spell").innerHTML=head("✏️","Step 6 · Spell it","In IELTS you often have to <b>write</b> words from the text. A spelling mistake in IELTS = a wrong answer! Press ▶ to hear the word, 🐢 to hear it spelt slowly, or 💬 to hear it in a sentence. Then type it.","ستكتبين كلمات من النص في الاختبار. أي خطأ إملائي يعني إجابة خاطئة. استمع واكتب الكلمة.")+
+  ``+
+  D.spell.map((w,i)=>{const st=S.spell["w"+i];return `<div class="q"><div class="spell"><b>${i+1}.</b><button class="playb" data-sw="${i}">▶ Hear</button><button class="playb slow" data-sws="${i}">🐢 Slowly</button><button class="playb sent" data-ssn="${i}">💬 In a sentence</button>
+   <input id="sp${i}" autocomplete="off" spellcheck="false" placeholder="type the word" value="${st?esc(w.w):''}" class="${st?'ok':''}" ${st?'disabled':''}><button class="btn w" data-sc="${i}">Check</button>
+   <span class="hint">${esc(w.clue)}</span></div><div class="fb ${st?'show ok':''}" id="sfb${i}">${st?'✅ Correct!':''}</div></div>`}).join("")+
+  (D.names.length?`<div class="lab" style="margin-top:18px">Part B · Names spelt letter by letter</div><div class="tip">In Part 1, names are often <b>spelt out</b>. “<b>Double R</b>” means write <b>RR</b>. Press ▶, then write the name you hear.</div>`+
+  D.names.map((w,i)=>{const st=S.spell["n"+i];return `<div class="q"><div class="spell"><b>${String.fromCharCode(65+i)}.</b><button class="playb" data-sn="${i}">▶ Spell it</button><button class="playb slow" data-sns="${i}">🐢 Slowly</button>
+   <input id="sn${i}" autocomplete="off" spellcheck="false" placeholder="${esc(w.clue)}" value="${st?esc(w.w):''}" class="${st?'ok':''}" ${st?'disabled':''}><button class="btn w" data-nc="${i}">Check</button></div><div class="fb ${st?'show ok':''}" id="nfb${i}">${st?'✅ Correct!':''}</div></div>`}).join(""):"")+
+  `<div class="scorebar"><span class="pts" id="sN"></span>${nextBtn("spell")}</div>`;sCount();
+};
+function sCount(){const n=Object.keys(S.spell).length,t=D.spell.length+D.names.length;const e=$("#sN");if(e)e.textContent=`${n}/${t} spelt correctly`;if(n===t)finishStep("spell","Perfect spelling! ✏️")}
+function checkSpell(kind,i){const w=kind==="w"?D.spell[i]:D.names[i],inp=$(kind==="w"?"#sp"+i:"#sn"+i),fb=$(kind==="w"?"#sfb"+i:"#nfb"+i);
+  const got=normW(inp.value),want=normW(w.w);if(!got){toast("Type the word first");return}
+  if(got===want){inp.className="ok";inp.disabled=true;S.spell[kind+i]=1;S.pts+=3;fb.className="fb show ok";fb.innerHTML="✅ Correct!";confetti(25);sCount()}
+  else{inp.className="no";fb.className="fb show no";const close=lev(got,want)<=2;
+    fb.innerHTML=`${close?"Nearly!":"Not yet."} Your spelling: <span class="diff">${diffHTML(got,want)}</span> ${close?"(red = a wrong letter, <span class=\"x\">_</span> = a missing letter)":""} Listen again 🐢 and try once more.`;}}
+function lev(a,b){const m=a.length,n=b.length,d=[...Array(m+1)].map((_,i)=>[i,...Array(n).fill(0)]);for(let j=1;j<=n;j++)d[0][j]=j;for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[m][n]}
+document.addEventListener("click",e=>{
+  let b;
+  if(b=e.target.closest("[data-sw]")){say(D.spell[+b.dataset.sw].w);return}
+  if(b=e.target.closest("[data-sws]")){spellOut(D.spell[+b.dataset.sws].w,true);return}
+  if(b=e.target.closest("[data-ssn]")){const w=D.spell[+b.dataset.ssn];say(w.w+". ... "+w.sent+" ... "+w.w+".",0.85);return}
+  if(b=e.target.closest("[data-sn]")){spellOut(D.names[+b.dataset.sn].w,false);return}
+  if(b=e.target.closest("[data-sns]")){spellOut(D.names[+b.dataset.sns].w,true);return}
+  if(b=e.target.closest("[data-sc]")){checkSpell("w",+b.dataset.sc);return}
+  if(b=e.target.closest("[data-nc]")){checkSpell("n",+b.dataset.nc);return}
+});
+document.addEventListener("keydown",e=>{if(e.key!=="Enter")return;const t=e.target;if(t.id&&t.id.startsWith("sp"))checkSpell("w",+t.id.slice(2));if(t.id&&t.id.startsWith("sn"))checkSpell("n",+t.id.slice(2))});
+
+/* ---------- 6 FINAL CHECK ---------- */
+let FQ=null,fAns={};
+function buildFinal(){FQ=shuffle(D.final).map(q=>({...q,o:shuffle(q.opts)}));fAns={}}
+render.final=()=>{
+  if(!FQ)buildFinal();
+  const res=S.final;
+  $("#v-final").innerHTML=head("🏁","Step 7 · Final check",`${FQ.length} mixed questions. Score <b>80% or more</b> to unlock your certificate.`,"اختبار نهائي. احصل على ٨٠٪ أو أكثر لتحصل على الشهادة.")+
+  FQ.map((q,k)=>`<div class="q"><div class="stem">${k+1}. ${q.q}</div><div class="chips" data-fq="${k}">${q.o.map(o=>`<button class="chip" data-v2="${esc(o)}">${esc(o)}</button>`).join("")}</div><div class="fb" id="ffb${k}"></div></div>`).join("")+
+  `<div class="scorebar"><button class="btn p" id="fCheck">✅ Check my answers</button><button class="btn w" id="fRetry">↺ New try</button><span class="pts" id="fScore"></span></div><div id="certArea"></div>`;
+  $("#fCheck").onclick=checkFinal;$("#fRetry").onclick=()=>{buildFinal();render.final()};
+  if(res)showCert(res);
+};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-fq] .chip");if(!b||b.disabled)return;const k=+b.parentElement.dataset.fq;fAns[k]=b.dataset.v2;b.parentElement.querySelectorAll(".chip").forEach(c=>c.style.borderColor=c===b?"var(--a3)":"");b.parentElement.querySelectorAll(".chip").forEach(c=>c.style.background=c===b?"var(--soft)":"")});
+function checkFinal(){
+  const missing=FQ.filter((q,k)=>!fAns[k]).length;if(missing){toast(`Answer all questions first (${missing} left)`);return}
+  let sc=0;FQ.forEach((q,k)=>{const ok=fAns[k]===q.ans;if(ok)sc++;const box=$(`[data-fq="${k}"]`);box.querySelectorAll(".chip").forEach(c=>{c.disabled=true;c.style.background="";c.style.borderColor="";if(c.dataset.v2===q.ans)c.classList.add("right");else if(c.dataset.v2===fAns[k])c.classList.add("wrong")});
+    const f=$("#ffb"+k);f.className="fb show "+(ok?"ok":"no");f.innerHTML=(ok?"✅ ":"❌ The answer is <b>"+esc(q.ans)+"</b>. ")+q.why});
+  const pct=Math.round(sc/FQ.length*100),pass=pct>=80;S.final={sc,tot:FQ.length,pct,pass};
+  $("#fScore").textContent=`${sc}/${FQ.length} · ${pct}% ${pass?"🎉":"💪 Try again for 80%"}`;
+  if(pass){finishStep("final","You passed! 🏆");confetti(200);showCert(S.final)}else{showCert(S.final);toast("You can download your record, or try again for 80%.")}
+}
+function vRec(){const c=(o,t)=>Object.values(o).filter(v=>v&&(v.w===undefined?!v.t:v.w)).length+"/"+t;return `Words ${c(S.seen,D.words.length)} · Meaning clues ${c(S.trap,D.trap.length)} · Same meaning ${c(S.match,D.match.length)} · Word families ${c(S.family,D.family.length)}<br>Gap detective ${c(S.detect,D.detect.length)} · Spelling ${c(S.spell,D.spell.length+D.names.length)}`}
+function showCert(r){
+  $("#certArea").innerHTML=`<div class="card" style="text-align:center;margin-top:12px">Type your full name, then print or save your certificate as a PDF.<br><input class="namein" id="nameIn" placeholder="Your full name" value="${esc(S.name)}"> <button class="btn p" id="certPdf">⬇️ Download certificate (PDF)</button> <button class="btn w" id="pr">🖨️ Print</button>
+   <div style="margin-top:8px">${Object.keys(S.done).length>=7?'<span class="badge">🏅 All steps complete</span>':''}<span class="badge">⭐ ${S.pts} points</span></div></div>
+   <div class="cert" id="certPrint"><div class="cert-in"><div style="font-size:44px">${D.emoji}</div><div style="letter-spacing:3px;font-weight:800;color:var(--a3)">${r.pass?"CERTIFICATE OF ACHIEVEMENT":"CERTIFICATE OF COMPLETION"}</div><h2>${esc(D.title)}</h2>
+   <div>This certifies that</div><div class="nm" id="cn">${esc(S.name)||"Your Name"}</div><div>has ${r.pass?"learned":"studied"} the key vocabulary for ${esc(D.listenName)}</div>
+   <div style="font-size:22px;font-weight:900;margin-top:10px;color:var(--deep)">Final check: ${r.sc}/${r.tot} (${r.pct}%)</div><div style="margin-top:8px">${vRec()}</div>
+   <div style="margin-top:6px;color:var(--muted)">${new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"})}</div>
+   <div style="margin-top:16px;color:var(--muted)">LSC 0316 · New Batch 202620<br>Designed by: <b>Nazila Motahari</b></div></div></div>`;
+  $("#nameIn").oninput=e=>{S.name=e.target.value;$("#cn").textContent=S.name||"Your Name"};
+  $("#certPdf").onclick=()=>{if(!S.name.trim()){toast("Please type your name first");$("#nameIn").focus();return}certPDF(r)};
+  $("#pr").onclick=()=>{if(!S.name.trim()){toast("Please type your name first");return}try{window.print()}catch(e){toast("Printing works on the GitHub page.")}};
+}
+
+/* ---------- save / load ---------- */
+$("#saveBtn").onclick=()=>{const blob=new Blob([JSON.stringify({app:D.id,saved:new Date().toISOString(),state:S},null,1)],{type:"application/json"});
+  saveFile(`${D.id}_${safeName()}.json`,blob,"💾 Saved! Keep the file safe.")};
+$("#loadBtn").onclick=()=>$("#loadFile").click();
+$("#loadFile").onchange=e=>{const f=e.target.files[0];if(!f)return;const rd=new FileReader();rd.onload=()=>{try{const d=JSON.parse(rd.result);if(d.app!==D.id)throw 0;Object.assign(S,{seen:{},done:{},detect:{},match:{},trap:{},family:{},spell:{},final:null,name:"",pts:0},d.state);updateProg();render[cur]();toast("📂 Welcome back"+(S.name?", "+S.name:"")+"!")}catch(err){toast("⚠️ That file is not from this lesson.")}};rd.readAsText(f);e.target.value=""};
+$("#arBtn").onclick=()=>{document.body.classList.toggle("showar");$("#arBtn").classList.toggle("on")};
+
+
+/* ---------- files & PDF ---------- */
+const safeName=()=>(S.name||"student").replace(/[^\w\- ]/g,"").trim().replace(/\s+/g,"_")||"student";
+let DL=null;try{if(window.claude&&claude.use)claude.use("downloads").then(x=>DL=x).catch(()=>{})}catch(e){}
+async function saveFile(name,blob,msg){
+  if(DL){try{await DL.save({filename:name,data:blob});toast(msg||"⬇️ Saved!");}catch(e){toast(e&&e.code==="declined"?"Download cancelled":"⚠️ Download isn't available here");}return}
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);toast(msg||"⬇️ Downloaded!")}
+function makePDF(pages,wPt,hPt){ // pages: canvases -> PDF with one JPEG per page
+  const enc=new TextEncoder(),parts=[],offs=[];let len=0;
+  const push=x=>{const b=typeof x==="string"?enc.encode(x):x;parts.push(b);len+=b.length};
+  const n=pages.length,objs=[];
+  push("%PDF-1.4\n%\xE2\xE3\xCF\xD3\n");
+  const obj=(id,body,stream)=>{offs[id]=len;push(`${id} 0 obj\n${body}\n`);if(stream){push("stream\n");push(stream);push("\nendstream\n")}push("endobj\n")};
+  obj(1,"<< /Type /Catalog /Pages 2 0 R >>");
+  obj(2,`<< /Type /Pages /Count ${n} /Kids [${pages.map((_,i)=>`${3+i*3} 0 R`).join(" ")}] >>`);
+  pages.forEach((c,i)=>{const pid=3+i*3,cid=pid+1,iid=pid+2;
+    const b64=c.toDataURL("image/jpeg",0.9).split(",")[1],bin=atob(b64),img=new Uint8Array(bin.length);for(let k=0;k<bin.length;k++)img[k]=bin.charCodeAt(k);
+    const cs=`q ${wPt} 0 0 ${hPt} 0 0 cm /Im0 Do Q`;
+    obj(pid,`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${wPt} ${hPt}] /Resources << /XObject << /Im0 ${iid} 0 R >> >> /Contents ${cid} 0 R >>`);
+    obj(cid,`<< /Length ${cs.length} >>`,enc.encode(cs));
+    obj(iid,`<< /Type /XObject /Subtype /Image /Width ${c.width} /Height ${c.height} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${img.length} >>`,img)});
+  const total=3+n*3,xref=len;let x=`xref\n0 ${total}\n0000000000 65535 f \n`;for(let i=1;i<total;i++)x+=String(offs[i]).padStart(10,"0")+" 00000 n \n";
+  push(x+`trailer\n<< /Size ${total} /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF`);
+  return new Blob(parts,{type:"application/pdf"})}
+const CV=k=>getComputedStyle(document.documentElement).getPropertyValue(k).trim();
+const FONT='"Segoe UI","Trebuchet MS",Tahoma,Arial,sans-serif';
+const plain=t=>String(t).replace(/<[^>]+>/g,"");
+function wrap(cx,text,maxW){const words=String(text).split(" "),lines=[];let l="";words.forEach(w=>{const t=l?l+" "+w:w;if(cx.measureText(t).width>maxW&&l){lines.push(l);l=w}else l=t});if(l)lines.push(l);return lines}
+function newPage(W,H){const c=document.createElement("canvas");c.width=W;c.height=H;const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,W,H);return [c,x]}
+function glossaryPDF(){
+  const W=1240,H=1754,M=80,pages=[];let c,x,y,pg=0;
+  const deep=CV("--deep")||"#062a52",a3=CV("--a3")||"#0a63e0",a2=CV("--a2")||"#ffc531",a1=CV("--a1")||"#00d2e6",muted=CV("--muted")||"#555";
+  const cols=[M,M+300,M+760];// word | meaning+example | arabic
+  function footer(){x.fillStyle=muted;x.font=`20px ${FONT}`;x.textAlign="left";x.fillText(`${D.title} · LSC 0316 · New Batch 202620`,M,H-50);x.textAlign="right";x.fillText(`Designed by: Nazila Motahari   ·   page ${pg}`,W-M,H-50);x.textAlign="left"}
+  function start(first){[c,x]=newPage(W,H);pages.push(c);pg++;
+    if(first){const g=x.createLinearGradient(0,0,W,0);g.addColorStop(0,deep);g.addColorStop(1,a3);x.fillStyle=g;x.fillRect(0,0,W,230);
+      x.fillStyle=a2;x.fillRect(0,230,W,8);x.fillStyle="#fff";x.font=`bold 56px ${FONT}`;x.fillText(D.emoji+"  Glossary",M,110);
+      x.font=`28px ${FONT}`;x.fillText(D.title+"  ·  "+D.listenName,M,160);x.font=`24px ${FONT}`;x.globalAlpha=.85;x.fillText("Name: "+(S.name||"______________________"),M,205);x.globalAlpha=1;y=290}
+    else y=M;
+    x.fillStyle="#eef6ff";x.fillRect(M-10,y-34,W-2*M+20,50);x.fillStyle=deep;x.font=`bold 22px ${FONT}`;
+    x.fillText("WORD",cols[0],y);x.fillText("MEANING & EXAMPLE",cols[1],y);x.textAlign="right";x.fillText("العربية",W-M,y);x.textAlign="left";y+=40}
+  start(true);
+  D.words.forEach((w,i)=>{
+    x.font=`22px ${FONT}`;const mean=wrap(x,w.mean,cols[2]-cols[1]-20);x.font=`italic 21px ${FONT}`;const ex=wrap(x,"“"+plain(w.ex)+"”",cols[2]-cols[1]-20);
+    const h=Math.max(90,22+mean.length*30+ex.length*29+20);
+    if(y+h>H-100){footer();start(false)}
+    if(i%2){x.fillStyle="#f7fbff";x.fillRect(M-10,y-6,W-2*M+20,h)}
+    x.fillStyle=a1;x.fillRect(M-10,y-6,6,h);
+    x.fillStyle=deep;x.font=`bold 28px ${FONT}`;x.fillText(w.w,cols[0]+6,y+28);
+    x.fillStyle=a3;x.font=`bold 18px ${FONT}`;x.fillText(w.pos,cols[0]+6,y+56);
+    if(w.spell){x.fillStyle="#9a6b00";x.fillText("✏️ spelling",cols[0]+6,y+80)}
+    let yy=y+28;x.fillStyle="#1d2b3a";x.font=`22px ${FONT}`;mean.forEach(l=>{x.fillText(l,cols[1],yy);yy+=30});
+    x.fillStyle=muted;x.font=`italic 21px ${FONT}`;ex.forEach(l=>{x.fillText(l,cols[1],yy);yy+=29});
+    x.fillStyle=deep;x.font=`bold 26px Tahoma,${FONT}`;x.direction="rtl";x.textAlign="right";x.fillText(w.ar,W-M,y+30);x.direction="ltr";x.textAlign="left";
+    x.strokeStyle="#dbe7f3";x.lineWidth=1;x.beginPath();x.moveTo(M-10,y+h-6);x.lineTo(W-M+10,y+h-6);x.stroke();
+    y+=h});
+  footer();
+  saveFile(`${D.id}_Glossary.pdf`,makePDF(pages,595,842),"📄 Glossary downloaded!")}
+function certPDF(r){
+  const W=1754,H=1240,[c,x]=newPage(W,H);
+  const deep=CV("--deep")||"#062a52",a3=CV("--a3")||"#0a63e0",a2=CV("--a2")||"#ffc531",a1=CV("--a1")||"#00d2e6",muted=CV("--muted")||"#555";
+  const g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,"#ffffff");g.addColorStop(1,"#f1f8ff");x.fillStyle=g;x.fillRect(0,0,W,H);
+  x.strokeStyle=a3;x.lineWidth=14;x.strokeRect(40,40,W-80,H-80);x.strokeStyle=a2;x.lineWidth=5;x.strokeRect(72,72,W-144,H-144);
+  // corner ribbons
+  [[110,110],[W-110,110],[110,H-110],[W-110,H-110]].forEach(([cx,cy])=>{x.fillStyle=a1;x.beginPath();x.arc(cx,cy,16,0,7);x.fill()});
+  x.textAlign="center";x.font=`110px ${FONT}`;x.fillText(D.emoji,W/2,250);
+  x.fillStyle=a3;x.font=`bold 34px ${FONT}`;x.fillText(r.pass?"C E R T I F I C A T E   O F   A C H I E V E M E N T":"C E R T I F I C A T E   O F   C O M P L E T I O N",W/2,330);
+  x.fillStyle=deep;x.font=`bold 64px ${FONT}`;x.fillText(D.title,W/2,425);
+  x.fillStyle=muted;x.font=`32px ${FONT}`;x.fillText("This certifies that",W/2,510);
+  x.fillStyle=a3;x.font=`bold 80px ${FONT}`;x.fillText(S.name.trim(),W/2,615);
+  const nw=Math.max(500,x.measureText(S.name.trim()).width+80);x.fillStyle=a2;x.fillRect(W/2-nw/2,640,nw,6);
+  x.fillStyle="#1d2b3a";x.font=`32px ${FONT}`;x.fillText((r.pass?"has learned":"has studied")+" the key vocabulary for "+D.listenName,W/2,720);
+  x.fillStyle=deep;x.font=`bold 44px ${FONT}`;x.fillText(`Final check: ${r.sc}/${r.tot} (${r.pct}%)`,W/2,790);x.fillStyle="#1d2b3a";x.font=`26px ${FONT}`;vRec().split("<br>").forEach((l,i)=>x.fillText(l,W/2,838+i*36));
+  x.fillStyle=muted;x.font=`30px ${FONT}`;x.fillText(new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}),W/2,925);
+  x.strokeStyle="#9fb3c8";x.lineWidth=2;x.beginPath();x.moveTo(W/2-260,1010);x.lineTo(W/2+260,1010);x.stroke();
+  x.fillStyle=deep;x.font=`bold 30px ${FONT}`;x.fillText("Designed by: Nazila Motahari",W/2,1050);
+  x.fillStyle=muted;x.font=`24px ${FONT}`;x.fillText("LSC 0316 · New Batch 202620",W/2,1090);
+  saveFile(`${D.id}_Certificate_${safeName()}.pdf`,makePDF([c],842,595),"🏆 Certificate downloaded!")}
+
+/* ---------- confetti ---------- */
+const cv=$("#confetti"),cx=cv.getContext("2d");let parts=[],raf=null;
+function size(){cv.width=innerWidth;cv.height=innerHeight}addEventListener("resize",size);size();
+function confetti(n){for(let i=0;i<n;i++)parts.push({x:Math.random()*cv.width,y:-20-Math.random()*cv.height*.3,vx:(Math.random()-.5)*4,vy:2+Math.random()*4,r:4+Math.random()*6,c:D.confetti[i%D.confetti.length],a:Math.random()*6});if(!raf)loop()}
+function loop(){cx.clearRect(0,0,cv.width,cv.height);parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.05;p.a+=.15;cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.fillStyle=p.c;cx.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);cx.restore()});parts=parts.filter(p=>p.y<cv.height+30);if(parts.length)raf=requestAnimationFrame(loop);else{raf=null;cx.clearRect(0,0,cv.width,cv.height)}}
+
+go("home");
+}
+</script>
+</body>
+</html>
